@@ -1,0 +1,15 @@
+{
+  "name": "talk-the-walk",
+  "description": "A voice walk that turns into job application answers.",
+  "owner": {
+    "name": "Leon Malisov",
+    "url": "https://github.com/leonimanuel"
+  },
+  "plugins": [
+    {
+      "name": "talk-the-walk",
+      "source": "./",
+      "description": "Go for a walk, talk to Claude about your work, come home to drafted job application answers."
+    }
+  ]
+}

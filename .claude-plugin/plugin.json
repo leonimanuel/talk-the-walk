@@ -1,0 +1,8 @@
+{
+  "name": "talk-the-walk",
+  "version": "0.1.0",
+  "description": "Go for a walk, talk to Claude about your work, come home to drafted job application answers.",
+  "author": { "name": "Leon Malisov", "url": "https://github.com/leonimanuel" },
+  "homepage": "https://github.com/leonimanuel/talk-the-walk",
+  "license": "MIT"
+}
